@@ -37,9 +37,16 @@ Project requirements are organized into the following categories:
 ## Project Structure
 
 ```text
-library-requirements/
+Library-Requirements/
 │
-└── README.md
+├── README.md
+│
+├── docs/
+│   └── SRS.md
+│
+├── src/
+│
+└── tests/
 ```
 
 ## Project Status
